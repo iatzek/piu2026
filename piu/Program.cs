@@ -22,11 +22,11 @@ namespace piu
                 double x1 = (-b - Math.Sqrt(delta)) / (2 * a);
                 double x2 = (-b + Math.Sqrt(delta)) / (2 * a);
                 Console.WriteLine($"x1={x1}, x2={x2}");
-            }
-            else if (delta == 0)
+            } else if (delta == 0)
             {
-                double x = -b / 2 / a;
-                Console.WriteLine("Podwojny pierwiastek " + x);
+                double x = (-b) / (2 * a);
+                Console.WriteLine($"podwójny pierwiastek x={x}");
+                
             } else
             {
                 Console.WriteLine("brak rozwiązań");
